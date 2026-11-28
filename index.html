@@ -348,7 +348,7 @@
 
     .reach-columns {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: minmax(240px, 420px);
       gap: 14px;
       margin-top: 18px;
     }
@@ -357,7 +357,7 @@
       background: #ffffff;
       border: 1px solid var(--line-hair);
       border-radius: var(--radius-md);
-      padding: 16px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
       gap: 8px;
@@ -689,12 +689,6 @@
       <g id="icon-telegram">
         <path fill="currentColor" d="M21.9 4.6c-.2-.2-.6-.2-1-.1L2.6 11.4c-.4.2-.7.5-.7.9 0 .4.3.7.7.9l4.4 1.5 1.7 5.5c.1.4.5.7.9.7.3 0 .6-.1.8-.4l2.5-2.7 4.6 3.4c.2.1.4.2.7.2.5 0 .9-.4 1-.9l3.3-15.4c.1-.4 0-.8-.3-1.1zM9.2 14.9l9.6-7.6-7.7 9-.4 3.2-1.5-4.6z"/>
       </g>
-      <g id="icon-max">
-        <path fill="currentColor" d="M12 2.5C6.5 2.5 2.5 6.4 2.5 11.6c0 2.3.9 4.5 2.4 6.1L4 21.5l4-1.1c1.2.4 2.6.6 4 .6 5.5 0 9.5-3.9 9.5-9.4S17.5 2.5 12 2.5zm0 16.4c-1.2 0-2.4-.2-3.5-.6l-.4-.1-2.3.6.6-2.2-.2-.4c-1.2-1.3-1.9-3-1.9-4.8 0-4 3.1-7.1 7.5-7.1s7.5 3.1 7.5 7.1-3.1 7.2-7.5 7.2zm3.8-5.3c-.2-.1-1.2-.6-1.4-.7-.2-.1-.3-.1-.5.1-.1.2-.6.7-.7.8-.1.1-.3.2-.5.1-.2-.1-.9-.3-1.7-1.1-.6-.6-1.1-1.3-1.2-1.5-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.2-.7-1.6-.2-.4-.3-.3-.5-.3h-.4c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 3.9 3.5.5.2 1 .4 1.3.5.6.2 1.1.2 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.4-.3z"/>
-      </g>
-      <g id="icon-phone">
-        <path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/>
-      </g>
     </defs>
   </svg>
 
@@ -704,7 +698,7 @@
         <span id="brandSecretTap" class="brand-mark" role="button" tabindex="0">meowkl</span>
         <nav class="nav-cluster" aria-label="Навигация">
           <a href="#catalog" class="nav-pill">Игрушки</a>
-          <a href="#contacts" class="nav-pill">Связь</a>
+          <a href="#contacts" class="nav-pill">Telegram</a>
         </nav>
       </div>
     </header>
@@ -716,7 +710,7 @@
             <div class="kicker">handmade plush &amp; charms</div>
             <h1>Мягкие игрушки и брелоки ручной работы</h1>
             <p class="hero-copy">
-              Каждая игрушка связана вручную — от мини-брелоков до мягких зайчиков. Выбирай готовые работы или напиши напрямую для заказа.
+              Каждая игрушка связана вручную — от мини-брелоков до мягких зайчиков. Выбирай готовые работы или напиши напрямую в Telegram для заказа.
             </p>
             <div class="hero-cta-row">
               <a href="#catalog" class="btn btn-accent">Смотреть каталог</a>
@@ -741,8 +735,8 @@
       <section id="contacts">
         <div class="container">
           <div class="reach-sheet">
-            <h2>Как связаться</h2>
-            <p class="band-note">По вопросам покупки, бронирования и индивидуальных заказов.</p>
+            <h2>Связь только в Telegram</h2>
+            <p class="band-note">По вопросам покупки, бронирования и индивидуальных заказов пишите в Telegram.</p>
 
             <div class="reach-columns">
               <div class="reach-card">
@@ -754,39 +748,9 @@
                 <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:4px;">
                   <a href="https://t.me/meokinss" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
                     <svg class="ico" viewBox="0 0 24 24"><use href="#icon-telegram"/></svg>
-                    Написать
+                    Написать в Telegram
                   </a>
                   <button type="button" class="btn btn-sm copy-btn" data-copy="@meokinss">Копировать</button>
-                </div>
-              </div>
-
-              <div class="reach-card">
-                <span class="reach-kind">
-                  <svg class="ico" viewBox="0 0 24 24"><use href="#icon-max"/></svg>
-                  Мессенджер MAX
-                </span>
-                <span class="reach-main">+7 900 911 0286</span>
-                <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:4px;">
-                  <a href="https://max.ru/u/79009110286" target="_blank" rel="noopener noreferrer" class="btn btn-moss btn-sm">
-                    <svg class="ico" viewBox="0 0 24 24"><use href="#icon-max"/></svg>
-                    Открыть MAX
-                  </a>
-                  <button type="button" class="btn btn-sm copy-btn" data-copy="+79009110286">Копировать</button>
-                </div>
-              </div>
-
-              <div class="reach-card">
-                <span class="reach-kind">
-                  <svg class="ico" viewBox="0 0 24 24"><use href="#icon-phone"/></svg>
-                  Телефон
-                </span>
-                <span class="reach-main">+7 900 911 0286</span>
-                <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:4px;">
-                  <a href="tel:+79009110286" class="btn btn-sm">
-                    <svg class="ico" viewBox="0 0 24 24"><use href="#icon-phone"/></svg>
-                    Позвонить
-                  </a>
-                  <button type="button" class="btn btn-sm copy-btn" data-copy="+7 900 911 0286">Копировать</button>
                 </div>
               </div>
             </div>
@@ -870,18 +834,10 @@
           © <span id="yearSpan"></span> meowkl
           <button type="button" class="stealth-trigger" id="stealthAdminBtn" aria-label="Доступ">••</button>
         </span>
-        <div class="footer-contact-box" aria-label="Быстрая связь">
+        <div class="footer-contact-box" aria-label="Связь в Telegram">
           <a href="https://t.me/meokinss" target="_blank" rel="noopener noreferrer" class="nav-pill">
             <svg class="ico" viewBox="0 0 24 24"><use href="#icon-telegram"/></svg>
-            Telegram
-          </a>
-          <a href="https://max.ru/u/79009110286" target="_blank" rel="noopener noreferrer" class="nav-pill">
-            <svg class="ico" viewBox="0 0 24 24"><use href="#icon-max"/></svg>
-            MAX
-          </a>
-          <a href="tel:+79009110286" class="nav-pill">
-            <svg class="ico" viewBox="0 0 24 24"><use href="#icon-phone"/></svg>
-            +7 900 911 0286
+            Telegram @meokinss
           </a>
         </div>
       </div>
@@ -901,11 +857,10 @@
   <div class="toast" id="toastBox" role="status" aria-live="polite"></div>
 
   <script>
-    const STORAGE_KEY = "meowkl_plush_catalog_v12";
+    const STORAGE_KEY = "meowkl_plush_catalog_v13";
     const GH_TOKEN_KEY = "meowkl_gh_pat_v1";
     const ADMIN_PIN = "M9#kP2$vL8!x";
 
-    /* Жёсткая привязка репозитория для работы на домене meowkl.online */
     const REPO_INFO = {
       owner: "antonpustoshyy-alt",
       repo: "meowkl.github.io"
@@ -1223,15 +1178,7 @@
         <div style="display:flex; flex-direction:column; gap:10px;">
           <a href="https://t.me/meokinss?text=${text}" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
             <svg class="ico" viewBox="0 0 24 24"><use href="#icon-telegram"/></svg>
-            Telegram (@meokinss)
-          </a>
-          <a href="https://max.ru/u/79009110286" target="_blank" rel="noopener noreferrer" class="btn btn-moss">
-            <svg class="ico" viewBox="0 0 24 24"><use href="#icon-max"/></svg>
-            MAX (+7 900 911 0286)
-          </a>
-          <a href="tel:+79009110286" class="btn">
-            <svg class="ico" viewBox="0 0 24 24"><use href="#icon-phone"/></svg>
-            +7 900 911 0286
+            Написать в Telegram (@meokinss)
           </a>
         </div>
       `);
