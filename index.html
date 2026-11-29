@@ -667,12 +667,52 @@
       .admin-split { grid-template-columns: 1fr; }
     }
 
-    @media (max-width: 560px) {
-      .container { padding: 0 14px; }
+    @media (max-width: 640px) {
+      .container { padding: 0 12px; }
       header { padding: max(10px, env(safe-area-inset-top)) 10px 6px; }
       .header-bar { padding: 6px 10px 6px 16px; }
       .hero-cta-row .btn { width: 100%; }
-      .showcase-grid { grid-template-columns: 1fr; gap: 16px; }
+      .showcase-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .toy-tile {
+        padding: 7px;
+        border-radius: 20px;
+      }
+      .toy-photo {
+        border-radius: 14px;
+      }
+      .price-tag {
+        bottom: 6px;
+        right: 6px;
+        font-size: 0.78rem;
+        padding: 4px 9px;
+      }
+      .toy-meta {
+        padding: 9px 3px 2px;
+        gap: 4px;
+      }
+      .toy-name {
+        font-size: 0.9rem;
+        line-height: 1.25;
+      }
+      .toy-caption {
+        font-size: 0.76rem;
+        line-height: 1.35;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      .toy-footer {
+        padding-top: 6px;
+      }
+      .toy-footer .btn-sm {
+        min-height: 34px;
+        padding: 6px 10px;
+        font-size: 0.8rem;
+      }
       .reach-sheet { padding: 18px; }
       .reach-columns { grid-template-columns: 1fr; }
       .admin-drawer { padding: 18px; }
@@ -857,7 +897,7 @@
   <div class="toast" id="toastBox" role="status" aria-live="polite"></div>
 
   <script>
-    const STORAGE_KEY = "meowkl_plush_catalog_v13";
+    const STORAGE_KEY = "meowkl_plush_catalog_v14";
     const GH_TOKEN_KEY = "meowkl_gh_pat_v1";
     const ADMIN_PIN = "M9#kP2$vL8!x";
 
